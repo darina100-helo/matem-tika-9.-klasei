@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>Matemātikas špiks</title>
+
+    <!-- Vienkāršs stils (CSS)-->
+     <style>
+        body {
+font-family: Arial;
+margin: 0;
+background-color: #f0f0f0;
+        }
+
+        header {
+background-color: #2c3e50;
+color: white;
+padding: 10px;
+text-align: center;
+        }
+
+.container {
+    display: flex;
+}
+
+.menu {
+    width: 200px;
+background-color: lightpink;
+padding: 10px;
+}
+
+.menu button {
+width: 100%;
+margin-bottom: 5px;
+padding: 8px;
+}
+
+.submenu {
+display: none;
+margin-left: 10px;
+}
+
+.submenu a {
+display: block;
+font-size: 14px;
+}
+
+.content {
+padding: 20px;
+background-color: white;
+width: 100%;
+}
+
+img {
+    width: 100%;
+    max-width: 400px;
+}
+
+     </style>
+</head>
+<body>
+
+<header>
+<h2>Matemātikas mācību platforma</h2>
+</header>
+
+<div class="container">
+
+<!-- Kreisā izvēlne -->
+<div class="menu">
+
+<button onclick="radit('profils')">Profils</button>
+<div id="profils" class="submenu">
+<a href="#">Vēsture</a>
+<a href="#">Parole</a>
+<a href="#">Saglabātās lietas</a>
+</div>
+
+<button onclick="radit('teorija')">Teorija</button>
+<div id="teorija" class="submenu">
+    <a href="https://www.uzdevumi.lv" target="_blank">Uzdevumi.lv</a>
+    <a href="https://www.soma.lv" target="_blank">Soma.lv</a>
+
+<button onclick="radit('uzdevumi')">Uzdevumi</button>
+<div id="uzdevumi" class="submenu">
+    <a href="https://www.uzdevumi.lv" target="_blank">Uzdevumi.lv</a>
+    <a href="https://www.soma.lv" target="_blank">Soma.lv</a>
+</div>
+
+</div>
+
+<!-- Galvenais saturs -->
+<div class="content">
+<h3>Laipni lūdzam!</h3>
+<p>Šī ir vienkārša matemātikas mājaslapa, kas tev palīdzēs izprast nesaprotamo.</p>
+<p>Izmanto kreiso izvēlni, lai atvērtu sadaļas.</p>
+
+<img src="https://lastatic.ams3.cdn.digitaloceanspaces.com/2025/03/matematika-1024x683.png" alt="Mācības">
+</div>
+
+</div>
+
+<!-- Vienkāršs JavaScript -->
+<script>
+function radit(id) {
+var x = document.getElementById(id);
+if (x.style.display === "block") {
+x.style.display = "none";
+} else {
+x.style.display = "block";
+}
+}
+</script>
+
+</body>
+</html>
